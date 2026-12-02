@@ -95,6 +95,7 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [SayGm](https://saygm.com) - OpenAI-compatible gateway to Claude, GPT, and open weight models that routes prompts through an Intel TDX. Fully confidential when served by a TEE Operator, privacy enhanced when routing to frontier labs.
 * [SealedIn - Attested LLM API gateway in Intel TDX in front of GPU enclaves](https://sealedin.ai/)
 * [Super Protocol](https://superprotocol.com) - Confidential AI platform: hardware-attested execution of AI workloads in CPU and GPU TEEs for regulated industries.
+* [Morse Private Inference - OpenAI-compatible API behind attested AWS Nitro enclaves](https://trymorse.ai/inference?src=gh-awesome-confidential-computing) - TLS terminates inside the enclave, which runs open-source code; `npx @askmorse/verify inference.trymorse.ai` checks that the running enclave matches a release published at [trymorse/morse-enclave](https://github.com/trymorse/morse-enclave). On the TEE tier, a request goes to a hardware enclave run by Phala, NEAR AI or Tinfoil, and Morse checks that enclave's attestation first.
 * [OpenAI's Private Inference, explained: what it seals, and what it doesn't](https://www.grep.tips/articles/openai-private-inference-explained) - Plain-language read of OpenAI's confidential-computing inference announcement and the limits in its white paper.
 
 
