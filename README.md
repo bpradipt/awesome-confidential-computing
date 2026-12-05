@@ -43,9 +43,7 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 ## Overview
 
 - [Process-Based and VM-Based TEEs](https://next.redhat.com/2019/12/02/current-trusted-execution-environment-landscape/) - The two main TEE models and the hardware that implements them.
-- [Survey of Research on Confidential Computing (IET 2024)](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cmu2.12759)
 - [Confidential Computing Consortium – White Papers and Reports](https://confidentialcomputing.io/resources/white-papers-reports/) - Includes the CCC / Linux Foundation adoption studies.
-- [IDC Research: Confidential Computing as a Strategic Imperative (2025)](https://confidentialcomputing.io/wp-content/uploads/sites/10/2025/11/US53866125.pdf)
 
 ## Hardware
 
@@ -89,26 +87,26 @@ Linux kernel documentation for each TEE:
 
 - [Remote ATtestation procedureS (RATS) Architecture – RFC 9334](https://www.rfc-editor.org/rfc/rfc9334.html) - IETF reference architecture and terminology for remote attestation.
 - [Understanding the Attestation Process](https://pradiptabanerjee.medium.com/understanding-attestation-process-in-a-confidential-computing-solution-ef8f876f34eb) - How remote attestation works in a confidential computing solution.
-- [Comparing Attestation Processes Across Silicon Vendors](https://systex22.github.io/papers/systex22-final79.pdf)
+- [An Exploratory Study of Attestation Mechanisms for TEEs (SysTEX 2022)](https://systex22.github.io/papers/systex22-final79.pdf) - Compares attestation in Intel SGX, Arm TrustZone, AMD SEV and emerging RISC-V TEEs.
 - [Trustee](https://github.com/confidential-containers/trustee) - Remote attestation and secret delivery services from Confidential Containers.
 - [Veraison](https://github.com/veraison) - Open-source attestation verification (CCC project).
 - [Keylime](https://github.com/keylime/keylime) - TPM-based remote attestation (CNCF project).
-- [Azure Attestation](https://docs.microsoft.com/en-us/azure/attestation/overview)
-- [Intel Trust Authority](https://www.intel.com/content/www/us/en/security/trust-authority.html)
-- [IETF CoRIM - Concise Reference Integrity Manifest](https://datatracker.ietf.org/doc/draft-ietf-rats-corim/)
-- [ARM CCA Attestation Token Specification](https://datatracker.ietf.org/doc/draft-ffm-rats-cca-token/)
-- [Intel CoRIM Profile for Remote Attestation](https://datatracker.ietf.org/doc/draft-cds-rats-intel-corim-profile/)
+- [Azure Attestation](https://docs.microsoft.com/en-us/azure/attestation/overview) - Microsoft's managed service that verifies TEE evidence and issues attestation tokens.
+- [Intel Trust Authority](https://www.intel.com/content/www/us/en/security/trust-authority.html) - Intel's attestation service for Intel TDX, Intel SGX and NVIDIA GPUs.
+- [IETF CoRIM - Concise Reference Integrity Manifest](https://datatracker.ietf.org/doc/draft-ietf-rats-corim/) - Format for the reference values and endorsements that a verifier compares evidence against.
+- [ARM CCA Attestation Token Specification](https://datatracker.ietf.org/doc/draft-ffm-rats-cca-token/) - Format of the attestation token for Arm CCA platforms and Realms.
+- [Intel CoRIM Profile for Remote Attestation](https://datatracker.ietf.org/doc/draft-cds-rats-intel-corim-profile/) - CoRIM extensions for Intel TEE reference values.
 - [voltage-verify](https://github.com/VoltageGPU/voltage-verify) - Tenant-side verifier for Intel TDX quotes and NVIDIA GPU attestation tokens, online or offline, with dated evidence bundles from 8x H100 and 8x H200 nodes.
 
 ## Confidential AI
 
 ### Background
 
-- [NVIDIA Confidential Computing for Secure AI](https://developer.nvidia.com/blog/confidential-computing-on-h100-gpus-for-secure-and-trustworthy-ai/)
-- [NVIDIA Secure AI Whitepaper (Blackwell and Hopper)](https://docs.nvidia.com/nvidia-secure-ai-with-blackwell-and-hopper-gpus-whitepaper.pdf)
-- [Google Confidential Accelerators for AI Workloads](https://cloud.google.com/blog/products/identity-security/how-confidential-accelerators-can-boost-ai-workload-security)
-- [Red Hat: AI Inference with Confidential Computing](https://next.redhat.com/2025/10/23/enhancing-ai-inference-security-with-confidential-computing-a-path-to-private-data-inference-with-proprietary-llms/)
-- [Red Hat: Confidential Containers with NVIDIA Accelerated Computing](https://www.redhat.com/en/blog/ai-meets-security-poc-run-workloads-confidential-containers-using-nvidia-accelerated-computing)
+- [NVIDIA Confidential Computing for Secure AI](https://developer.nvidia.com/blog/confidential-computing-on-h100-gpus-for-secure-and-trustworthy-ai/) - How H100 GPUs protect AI models and data while in use.
+- [NVIDIA Secure AI Whitepaper (Blackwell and Hopper)](https://docs.nvidia.com/nvidia-secure-ai-with-blackwell-and-hopper-gpus-whitepaper.pdf) - Confidential computing architecture and attestation on NVIDIA Hopper and Blackwell GPUs.
+- [Google Confidential Accelerators for AI Workloads](https://cloud.google.com/blog/products/identity-security/how-confidential-accelerators-can-boost-ai-workload-security) - Running AI workloads on Google Cloud confidential VMs with attached GPUs.
+- [Red Hat: AI Inference with Confidential Computing](https://next.redhat.com/2025/10/23/enhancing-ai-inference-security-with-confidential-computing-a-path-to-private-data-inference-with-proprietary-llms/) - Protecting private data and proprietary LLMs during inference.
+- [Red Hat: Confidential Containers with NVIDIA Accelerated Computing](https://www.redhat.com/en/blog/ai-meets-security-poc-run-workloads-confidential-containers-using-nvidia-accelerated-computing) - Proof of concept that runs AI workloads in Confidential Containers on NVIDIA GPUs.
 - [OpenAI's Private Inference, Explained](https://www.grep.tips/articles/openai-private-inference-explained) - Plain-language read of what OpenAI's confidential inference seals, and the limits in its white paper.
 
 ### Tools and Services
@@ -158,6 +156,7 @@ Linux kernel documentation for each TEE:
 ### Market and Adoption Studies
 
 - [IDC Spotlight: Confidential Computing Use Is Growing](https://my.idc.com/getdoc.jsp?containerId=US52508524)
+- [IDC Research: Confidential Computing as a Strategic Imperative (2025)](https://confidentialcomputing.io/wp-content/uploads/sites/10/2025/11/US53866125.pdf)
 
 ## Academic Papers
 
@@ -169,16 +168,17 @@ Linux kernel documentation for each TEE:
 - [GATOR-V: Production-Grade TEE for RISC-V](https://www.researchgate.net/publication/398472509_GATOR-V_Accelerating_the_RISC-V_Confidential_Computing_Ecosystem_with_a_Production-Grade_TEE)
 - [NVIDIA GPU Confidential Computing Demystified](https://arxiv.org/html/2507.02770v1)
 - [Confidential Computing across Edge-to-Cloud for ML: A Survey](http://arxiv.org/abs/2307.16447)
+- [Survey of Research on Confidential Computing (IET 2024)](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cmu2.12759)
 - [Privacy-Preserving Decentralized AI with Confidential Computing](https://arxiv.org/html/2410.13752v1)
 - [Efficient Privacy-Preserving ML with Lightweight TEE (PETS 2024)](https://petsymposium.org/popets/2024/popets-2024-0119.pdf)
 
 ## Related Lists and Community
 
-- [Awesome SGX Open Source](https://github.com/Maxul/Awesome-SGX-Open-Source)
-- [Awesome SGX](https://github.com/Jim8y/awesome-sgx)
+- [Awesome SGX Open Source](https://github.com/Maxul/Awesome-SGX-Open-Source) - Open-source projects that use Intel SGX.
+- [Awesome SGX](https://github.com/Jim8y/awesome-sgx) - Intel SGX papers, tools and other resources.
 - [Intel Confidential Computing Zoo](https://github.com/intel/confidential-computing-zoo) - Reference solutions for confidential computing on Intel platforms.
-- [Confidential Computing Consortium on GitHub](https://github.com/confidential-computing)
-- [Confidential Computing Summit](https://www.confidentialcomputingsummit.com/)
+- [Confidential Computing Consortium on GitHub](https://github.com/confidential-computing) - The CCC's governance, glossary and landscape repositories.
+- [Confidential Computing Summit](https://www.confidentialcomputingsummit.com/) - Industry conference on confidential computing.
 
 ## Contributing
 
