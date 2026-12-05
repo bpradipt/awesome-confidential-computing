@@ -23,7 +23,7 @@ Hardware, operating systems, open-source software, attestation, confidential AI,
 ## Start Here
 
 - 📖 **[Confidential Computing: A Practical Deep Dive](https://cc-book.github.io/cc-book/)** - Online book on TEEs, remote attestation, AMD SEV-SNP, Intel TDX, confidential VMs, Confidential Containers and confidential GPUs, with hands-on Kubernetes and Azure labs.
-- [Understanding a Confidential Computing Solution](https://bit.ly/cc-solution) - A mental model of the parts of a confidential computing solution and how they fit together.
+- [Understanding a Confidential Computing Solution](https://pradiptabanerjee.medium.com/understanding-a-confidential-computing-solution-a50c77bf7122?source=friends_link&sk=39195669d6d71c7425e921e085d7e941) - A mental model of the parts of a confidential computing solution and how they fit together.
 - [Confidential Computing Overview and Use Cases](https://confidentialcomputing.io/wp-content/uploads/sites/85/2021/03/confidentialcomputing_outreach_whitepaper-8-5x11-1.pdf) - Introductory white paper from the Confidential Computing Consortium (CCC).
 
 ## Big Picture
@@ -38,7 +38,7 @@ The diagram below gives a logical view of a confidential computing solution. Use
 
 ![Layers of a confidential computing solution: hardware with CC support, OS or hypervisor with CC support, the CC software stack and confidential apps, plus CC services such as attestation and key management, on-prem or in a public cloud](./images/cc-solution.png)
 
-Source: [Understanding a confidential computing solution](https://bit.ly/cc-solution)
+Source: [Understanding a confidential computing solution](https://pradiptabanerjee.medium.com/understanding-a-confidential-computing-solution-a50c77bf7122?source=friends_link&sk=39195669d6d71c7425e921e085d7e941)
 
 ## Overview
 
