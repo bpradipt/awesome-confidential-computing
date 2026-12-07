@@ -111,6 +111,7 @@ Linux kernel documentation for each TEE:
 
 ### Tools and Services
 
+- [CIFER](https://cifer.network/) - Zero-key post-quantum encryption infrastructure (NIST FIPS 203 ML-KEM-768 and AES-256-GCM) that shards private keys across TEE enclave clusters via threshold cryptography, with an open-source SDK ([cifer-sdk](https://github.com/cifer-security/cifer-sdk)).
 - [Confidential AI](https://confidential.ai) - Private, verifiable AI inference, agents and training. Hosted and self-hosted.
 - [Confidential Inference Directory](https://confidentialinference.net/) - Compare TEE-based AI inference providers by models, pricing and live attestation evidence.
 - [dstack](https://github.com/Dstack-TEE/dstack) - Deploy containerized apps into TEEs.
