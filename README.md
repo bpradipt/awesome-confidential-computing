@@ -108,6 +108,7 @@ Linux kernel documentation for each TEE:
 - [Red Hat: AI Inference with Confidential Computing](https://next.redhat.com/2025/10/23/enhancing-ai-inference-security-with-confidential-computing-a-path-to-private-data-inference-with-proprietary-llms/) - Protecting private data and proprietary LLMs during inference.
 - [Red Hat: Confidential Containers with NVIDIA Accelerated Computing](https://www.redhat.com/en/blog/ai-meets-security-poc-run-workloads-confidential-containers-using-nvidia-accelerated-computing) - Proof of concept that runs AI workloads in Confidential Containers on NVIDIA GPUs.
 - [OpenAI's Private Inference, Explained](https://www.grep.tips/articles/openai-private-inference-explained) - Plain-language read of what OpenAI's confidential inference seals, and the limits in its white paper.
+- [I ❤ PETs (Confidential RAG)](https://i-love-pets.github.io/pet-architectures/confidential-rag/) - A worked design for running retrieval-augmented generation in a TEE, with attestation, document access controls, and logging limits.
 
 ### Tools and Services
 
