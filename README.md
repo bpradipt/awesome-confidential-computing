@@ -115,6 +115,7 @@ Linux kernel documentation for each TEE:
 - [CIFER](https://cifer.network/) - Zero-key post-quantum encryption infrastructure (NIST FIPS 203 ML-KEM-768 and AES-256-GCM) that shards private keys across TEE enclave clusters via threshold cryptography, with an open-source SDK ([cifer-sdk](https://github.com/cifer-security/cifer-sdk)).
 - [Confidential AI](https://confidential.ai) - Private, verifiable AI inference, agents and training. Hosted and self-hosted.
 - [Confidential Inference Directory](https://confidentialinference.net/) - Compare TEE-based AI inference providers by models, pricing and live attestation evidence.
+- [Decision Models](https://decisionmodels.io/tee) - Hosted decision-model API; REAX 1.5 serves text and image requests exclusively on attested TEE hardware in the EU.
 - [dstack](https://github.com/Dstack-TEE/dstack) - Deploy containerized apps into TEEs.
 - [Morse Private Inference](https://trymorse.ai/inference) - OpenAI-compatible API behind attested AWS Nitro Enclaves; check the running enclave against [published releases](https://github.com/trymorse/morse-enclave) with `npx @askmorse/verify inference.trymorse.ai`.
 - [Private Mode AI](https://www.privatemode.ai/) - End-to-end encrypted generative AI service.
