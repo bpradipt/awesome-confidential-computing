@@ -97,6 +97,7 @@ Linux kernel documentation for each TEE:
 - [ARM CCA Attestation Token Specification](https://datatracker.ietf.org/doc/draft-ffm-rats-cca-token/) - Format of the attestation token for Arm CCA platforms and Realms.
 - [Intel CoRIM Profile for Remote Attestation](https://datatracker.ietf.org/doc/draft-cds-rats-intel-corim-profile/) - CoRIM extensions for Intel TEE reference values.
 - [voltage-verify](https://github.com/VoltageGPU/voltage-verify) - Tenant-side verifier for Intel TDX quotes and NVIDIA GPU attestation tokens, online or offline, with dated evidence bundles from 8x H100 and 8x H200 nodes.
+- [aws-nitro-attestation-verifier](https://github.com/prdai/aws-nitro-attestation-verifier) - Go reference implementation for AWS Nitro Enclaves remote attestation, covering enclave NSM document generation, EC2 vsock relay, and client-side certificate chain, COSE signature, nonce, and PCR verification.
 
 ## Confidential AI
 
