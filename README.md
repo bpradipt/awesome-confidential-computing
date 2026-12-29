@@ -82,6 +82,7 @@ Linux kernel documentation for each TEE:
 - [Occlum Library OS](https://github.com/occlum/occlum) - Memory-safe, multi-process library OS for Intel SGX.
 - [Open Enclave SDK](https://github.com/openenclave/openenclave) - SDK to build enclave applications in C and C++.
 - [Hypervisor (ARM64 S-EL2 SPMC)](https://github.com/willamhou/hypervisor) - ARM64 Type-1 bare-metal hypervisor and S-EL2 SPMC in `no_std` Rust, with FF-A v1.1 memory sharing that can coexist with pKVM.
+- [ST-DP](https://github.com/Secure-RADS/st-dp) - Research prototype for attested, auditable GDPR personal data processing on AWS Nitro Enclaves with KMS-gated decryption, `nsjail` sandboxing, and queryable access logs.
 
 ## Attestation
 
