@@ -119,6 +119,7 @@ Linux kernel documentation for each TEE:
 - [Confidential Inference Directory](https://confidentialinference.net/) - Compare TEE-based AI inference providers by models, pricing and live attestation evidence.
 - [Decision Models](https://decisionmodels.io/tee) - Hosted decision-model API; REAX 1.5 serves text and image requests exclusively on attested TEE hardware in the EU.
 - [dstack](https://github.com/Dstack-TEE/dstack) - Deploy containerized apps into TEEs.
+- [Inference Watch](https://inference.watch/?tee=1) - Live telemetry tracker for decentralized confidential AI inference networks (Phala, Tinfoil, Confidential AI, NEAR AI, Oasis, 0G, Arcium) showing TEE attestation status, model pricing, and 24h usage.
 - [Morse Private Inference](https://trymorse.ai/inference) - OpenAI-compatible API behind attested AWS Nitro Enclaves; check the running enclave against [published releases](https://github.com/trymorse/morse-enclave) with `npx @askmorse/verify inference.trymorse.ai`.
 - [Private Mode AI](https://www.privatemode.ai/) - End-to-end encrypted generative AI service.
 - [SayGm](https://saygm.com) - OpenAI-compatible gateway to Claude, GPT and open-weight models that routes prompts through Intel TDX.
